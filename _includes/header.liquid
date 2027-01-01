@@ -99,7 +99,7 @@
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   {% if p.permalink contains '/blog/' %}{% assign url = '/blog/' %} {% else %}{% assign url = p.url %}{% endif %}
                   {% if p.permalink == '/publications/' %}
-                    <a class="nav-link" href="https://scholar.google.co.uk/citations?user=W7QhPeUAAAAJ&amp;hl=en&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">
+                    <a class="nav-link" href="{{ p.redirect | escape }}" target="_blank" rel="noopener noreferrer">
                   {% else %}
                     <a class="nav-link" href="{{ url | relative_url }}">
                   {% endif %}
