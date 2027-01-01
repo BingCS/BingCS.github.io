@@ -28,27 +28,21 @@ nav_order: 2
         <li>
             <a href="https://scholar.google.com/citations?user=pIcSPzsAAAAJ&hl=en"  target="_blank"><strong>Shangjia Liu</strong></a>. BEng, MEng@WHU. September 2025 - Present.
         </li>
-
         <li>
             <a href="https://immortalqx.github.io/homepage/"  target="_blank"><strong>Quanxiang Liu</strong></a>. BEng, MEng@NPU. May 2026 - Present.
         </li>
-
          <li>
             <a href="https://yanzheliang.github.io/"  target="_blank"><strong>Yanzhe Liang</strong></a>. BEng@HUST, MEng@USTC. <strong>HKPFS</strong>, September 2026 - Present.
         </li>
-
          <li>
             <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Zhuoyuan Li</strong></a>. BEng@UESTC, MEng@USTC. September 2026 - Present.
         </li>
-
         <li>
             <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Junyuan Guo</strong></a>. BEng@SDU. September 2026 - Present.
         </li>
-
         <li>
             <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Haozheng Cui</strong></a>. BEng, MEng@UCL. September 2026 - Present.
         </li>
-        
   </ul>
 </section>
 
