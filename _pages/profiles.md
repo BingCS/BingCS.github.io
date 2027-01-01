@@ -28,6 +28,27 @@ nav_order: 2
         <li>
             <a href="https://scholar.google.com/citations?user=pIcSPzsAAAAJ&hl=en"  target="_blank"><strong>Shangjia Liu</strong></a>. BEng, MEng@WHU. September 2025 - Present.
         </li>
+
+        <li>
+            <a href="https://immortalqx.github.io/homepage/"  target="_blank"><strong>Quanxiang Liu</strong></a>. BEng, MEng@NPU. May 2026 - Present.
+        </li>
+
+         <li>
+            <a href="https://yanzheliang.github.io/"  target="_blank"><strong>Yanzhe Liang</strong></a>. BEng@HUST, MEng@USTC. <strong>HKPFS</strong>, September 2026 - Present.
+        </li>
+
+         <li>
+            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Zhuoyuan Li</strong></a>. BEng@UESTC, MEng@USTC. September 2026 - Present.
+        </li>
+
+        <li>
+            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Junyuan Guo</strong></a>. BEng@SDU. September 2026 - Present.
+        </li>
+
+        <li>
+            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Haozheng Cui</strong></a>. BEng, MEng@UCL. September 2026 - Present.
+        </li>
+        
   </ul>
 </section>
 
@@ -35,31 +56,32 @@ nav_order: 2
   <h4>Joint PhD Students</h4>
   <ul>
         <li>
-            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Wenzhi Guo</strong></a>. PhD@NJU. September 2023 - Present.
+            <a href="https://haru2022.github.io/"  target="_blank"><strong>Haochen HU</strong></a>. PhD@PolyU. May 2023 - Present.
         </li>
         <li>
-            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Di Zhang</strong></a>. PhD@HIT. September 2024 - Present.
+            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Wenzhi Guo</strong></a>. PhD@NJU&PolyU. September 2023 - December 2026.
         </li>
+        <li>
+            <a href="https://bingcs.github.io/people/"  target="_blank"><strong>Di Zhang</strong></a>. PhD@HIT&PolyU. September 2024 - Present.
+        </li>
+
   </ul>
 </section>
 
 <section>
-  <h4>Visiting Students</h4>
-  <ul>
-        <li>
-            <a href="https://www.cs.ox.ac.uk/people/jialu.wang/"  target="_blank"><strong>Jialu Wang</strong></a>. Dphil@Oxford. May 2024 - Present.
-        </li>
-  </ul>
-</section>
-
-<section>
-  <h4>Alumni</h4>
+  <h4>Exchange Students</h4>
   <ul>
         <li>
             <a href="https://scholar.google.com/citations?user=fl7zY9gAAAAJ&hl=en"  target="_blank"><strong>Zhaoliang Luan</strong></a>. Visiting Students, PhD@QMUL. September 2023 - January 2024.
         </li>
         <li>
             <a href="https://alexandor91.github.io/profiles_web/"  target="_blank"><strong>Xueyang Kang</strong></a>. Visiting Students, PhD@KU Leuven. October 2023 - February 2024.
+        </li>
+        <li>
+            <a href="https://www.cs.ox.ac.uk/people/jialu.wang/"  target="_blank"><strong>Jialu Wang</strong></a>. Visiting Students, Dphil@Oxford. May 2024 - October 2025.
+        </li>
+        <li>
+            <a href="https://scholar.google.com/citations?user=kFdOqXMAAAAJ&hl=en"  target="_blank"><strong>June Moh Goo</strong></a>. Visiting Students, PhD@UCL. October 2026 - January 2027.
         </li>
   </ul>
 </section>
