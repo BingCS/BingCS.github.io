@@ -2,15 +2,11 @@
 layout: page
 permalink: /publications/
 title: Publications
-description:  
 nav: true
 nav_order: 3
+redirect: "https://scholar.google.co.uk/citations?user=W7QhPeUAAAAJ&hl=en&sortby=pubdate"
 ---
 
-<!-- _pages/publications.md -->
-
-<div class="publications">
-
-{% bibliography %}
-
-</div>
+<script>
+  window.location.replace("{{ page.redirect }}");
+</script>
