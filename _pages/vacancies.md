@@ -11,7 +11,7 @@ nav_order: 5
 <section>
   <h4>Postdoc Positions</h4>
   
-  I have 4 Postdocs opening in 3D Computer Vision, Agentic Robotics. Please contact me with your publication list and latest CV.
+  I have 2 Postdocs opening in 3D Computer Vision, Agentic Robotics. Please contact me with your publication list and latest CV.
   
 </section>
 
