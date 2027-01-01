@@ -8,6 +8,10 @@ nav_order: 4
 ---
 
 ---
+**Trustworthy Scene Representation and Reasoning for Spatial Intelligence**
+
+**Spatially Grounded World Models for Embodied Intelligence**
+
 **Physically Consistent and Temporally Coherent Dynamic Scene Reconstruction with Unified Spatial Foundations** 
 
 **Large-Scale Complex 3D Geometric Feature Computation for Domestic Large Aircraft** 
