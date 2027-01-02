@@ -1,50 +1,66 @@
-- date: "2026-05-01"
+- date: "2027-01-02"
   text: >-
-    Five papers have been accepted to top-tier AI and CV conferences: 1 [ICLR 2026](https://iclr.cc/), 3
-    [CVPR 2026](https://cvpr.thecvf.com/) (including 1 Highlight), and 1 [ICML 2026](https://icml.cc/)!
-
-- date: "2026-01-10"
-  text: >-
-    Very honored to join
-    [IEEE Transactions on Image Processing (TIP)](https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing),
+    I serve as an **Area Chair** for [ICLR](https://iclr.cc/) and [ICML](https://icml.cc/) and as an **Associate Editor** for
+    [IEEE TIP](https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing),
     [Science Bulletin](https://www.sciencedirect.com/journal/science-bulletin) and
-    [Photogrammetric Record](https://onlinelibrary.wiley.com/journal/14779730) as **Associate Editors**!
+    [The Photogrammetric Record](https://onlinelibrary.wiley.com/journal/14779730).
+    [CVPR 2026](https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee#outstanding-reviewer) named me an **Outstanding Reviewer**.
 
-- date: "2025-12-24"
+- date: "2026-12-31"
   text: >-
-    Our team has received multiple prestigious recognitions, including
-    [Workshop Best Paper Award @ ACM MobiCom 2025 HotSense](https://hotsense.github.io/),
-    [John Davison Second Prize @ PE&RS 2025](https://asprs.org/Main/Main/Education---Careers/ASPRS-Awards.aspx) and
-    [Smart City Technology Innovation Bronze Award @ ICUI 2025](https://www.isocui.org/icui2025/awards)!
+    I joined [ISPRS Working Group I/7](https://commissions.isprs.org/comm1/wg7/) on Embodied Sensor Systems and In-sensor Intelligence
+    as **Scientific Secretary** for the 2026–2030 term. In July, I co-chaired the thematic session
+    [Spatial Intelligence in the Wild](https://www.isprs2026toronto.com/thematic-sessions) at the
+    [ISPRS Congress](https://www.isprs2026toronto.com/) in Toronto.
 
-- date: "2025-12-20"
+- date: "2026-12-16"
   text: >-
-    Our papers [Mini-Splatting2](https://bingcs.github.io/publications/) and [GrowSP++](https://bingcs.github.io/publications/) are
-    accepted by [TPAMI](https://www.computer.org/csdl/journal/tp)!
+    [EmbodiExp](https://arxiv.org/abs/2610.39180) and [SAM](https://openreview.net/forum?id=UGftJlN2a5) were accepted to **ICLR 2027**,
+    and **PointSpec** was accepted to [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)!
 
-- date: "2025-10-16"
+- date: "2026-12-03"
   text: >-
-    Our papers [MMOne](https://github.com/Neal2020GitHub/MMOne), [NormalCrafter](https://normalcrafter.github.io/),
-    [MambaML](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhu_MambaML_Exploring_State_Space_Models_for_Multi-Label_Image_Classification_ICCV_2025_paper.pdf)
-    are accepted by [ICCV 2025](https://iccv.thecvf.com/)!
+    I was invited to serve as a
+    [Technical Papers Committee Member (Area Chair)](https://asia.siggraph.org/2025/about-the-event/siggraph-asia-2025-committee/technical-papers-committee/)
+    and to chair the session on
+    [4D & Dynamic Scene Generation and Reconstruction](https://dl.acm.org/doi/proceedings/10.1145/3757377?tocHeading=heading19)
+    at [SIGGRAPH Asia 2025](https://asia.siggraph.org/2025/).
 
-- date: "2025-08-31"
+- date: "2026-12-01"
   text: >-
-    Invited as a
-    [Technical Papers Committee Member (Area Chair)](https://asia.siggraph.org/2025/about-the-event/siggraph-asia-2025-committee/technical-papers-committee/),
-    and also serving as
-    [Session Chair @ 4D & Dynamic Scene Generation and Reconstruction](https://dl.acm.org/doi/proceedings/10.1145/3757377?tocHeading=heading19)
-    in December 2025 for [SIGGRAPH Asia 2025](https://asia.siggraph.org/2025/)!
+    Two of our papers on underwater vision appeared in **Information Fusion**.
+    [P2UIE](https://doi.org/10.1016/j.inffus.2026.104557) enhances underwater images, while
+    [DeepTurbid](https://doi.org/10.1016/j.inffus.2025.103568) detects markers and estimates their poses in turbid water.
 
-- date: "2025-08-06"
+- date: "2026-11-24"
   text: >-
-    We will organize a Thematic Session, [Spatial Intelligence in the Wild](https://www.isprs2026toronto.com/thematic-sessions) at the
-    International Society for Photogrammetry and Remote Sensing [ISPRS Congress 2026](https://www.isprs2026toronto.com/). See you in
-    Toronto!
+    **IEEE TPAMI** accepted our paper on [Contextual Chamfer Distance](https://doi.org/10.1109/TPAMI.2026.3752196) for point cloud restoration.
+    **IEEE TIP** published [DiGS](https://doi.org/10.1109/TIP.2026.3755633) on surface reconstruction, and
+    **Automation in Construction** published [DAGRN](https://doi.org/10.1016/j.autcon.2026.106817) on indoor 3D scene graph prediction.
 
-- date: "2025-06-10"
+- date: "2026-11-09"
   text: >-
-    Two papers, [CMFM](https://www.sciencedirect.com/science/article/abs/pii/S0924271625003272) and
-    [PF-USIE](https://www.sciencedirect.com/science/article/abs/pii/S1566253525004385), have been accepted to
-    [ISPRS J](https://www.sciencedirect.com/journal/isprs-journal-of-photogrammetry-and-remote-sensing) and
-    [Information Fusion](https://www.sciencedirect.com/journal/information-fusion), respectively!
+    **ACM MM 2026** selected [Point Deformable Mamba](https://doi.org/10.1145/3767308.3835572)
+    for an [**oral presentation**](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=19)
+    and [ScanFlow](https://doi.org/10.1145/3767308.3836331) for a poster.
+
+- date: "2026-09-24"
+  text: >-
+    **NeurIPS 2026** accepted [PhyMo](https://neurips.cc/virtual/2026/poster/154704), our work on learning physical dynamics from video.
+    Our earlier papers this year include [R³L](https://proceedings.mlr.press/v306/gu26m.html) at **ICML 2026**,
+    [FleS](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f30e35a09ac622dec1c121a13dd809d4-Abstract-Conference.html) at **ICLR 2026**
+    and [CFM](https://doi.org/10.1609/aaai.v40i9.37669) at **AAAI 2026**.
+
+- date: "2026-06-17"
+  text: >-
+    [Selection-as-Nonlinearity](https://cvpr.thecvf.com/virtual/2026/poster/37390) was a **CVPR 2026 Highlight**
+    and won the **Compute Transparency Champion Award**. CVPR also accepted [DynFusion](https://cvpr.thecvf.com/virtual/2026/poster/37846)
+    and [PhysInOne](https://cvpr.thecvf.com/virtual/2026/poster/38597). **ECCV 2026** accepted
+    [PrimitiveUDF](https://doi.org/10.1007/978-3-032-37242-0_8) and [SCALE](https://doi.org/10.1007/978-3-032-37010-5_35).
+
+- date: "2026-02-17"
+  text: >-
+    Our [paper on 3D coral reef reconstruction](https://doi.org/10.14358/pers.24-00156r3) received the
+    [John I. Davidson President’s Award for Practical Papers](https://my.asprs.org/common/Uploaded%20files/2026%20Conference/2026_AwardsProgram.docx.pdf#page=9).
+    Our team also won the [Workshop Best Paper Award at ACM MobiCom 2025 HotSense](https://hotsense.github.io/)
+    and the [Smart City Technology Innovation Bronze Award at ICUI 2025](https://www.isocui.org/icui2025/awards).
