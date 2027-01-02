@@ -1,19 +1,50 @@
-- date: "2027-01-01"
-  text: >-
-    Two papers, **EmbodiExp** and **SAM**, have been accepted
-    to [ICLR 2027](https://iclr.cc/)!
-
 - date: "2026-05-01"
   text: >-
-    Five papers have been accepted to top-tier AI and CV conferences:
-    1 [ICLR 2026](https://iclr.cc/),
-    3 [CVPR 2026](https://cvpr.thecvf.com/) (including 1 Highlight),
-    and 1 [ICML 2026](https://icml.cc/)!
+    Five papers have been accepted to top-tier AI and CV conferences: 1 [ICLR 2026](https://iclr.cc/), 3
+    [CVPR 2026](https://cvpr.thecvf.com/) (including 1 Highlight), and 1 [ICML 2026](https://icml.cc/)!
 
 - date: "2026-01-10"
   text: >-
     Very honored to join
     [IEEE Transactions on Image Processing (TIP)](https://signalprocessingsociety.org/publications-resources/ieee-transactions-image-processing),
-    [Science Bulletin](https://www.sciencedirect.com/journal/science-bulletin)
-    and [Photogrammetric Record](https://onlinelibrary.wiley.com/journal/14779730)
-    as **Associate Editors**!
+    [Science Bulletin](https://www.sciencedirect.com/journal/science-bulletin) and
+    [Photogrammetric Record](https://onlinelibrary.wiley.com/journal/14779730) as **Associate Editors**!
+
+- date: "2025-12-24"
+  text: >-
+    Our team has received multiple prestigious recognitions, including
+    [Workshop Best Paper Award @ ACM MobiCom 2025 HotSense](https://hotsense.github.io/),
+    [John Davison Second Prize @ PE&RS 2025](https://asprs.org/Main/Main/Education---Careers/ASPRS-Awards.aspx) and
+    [Smart City Technology Innovation Bronze Award @ ICUI 2025](https://www.isocui.org/icui2025/awards)!
+
+- date: "2025-12-20"
+  text: >-
+    Our papers [Mini-Splatting2](https://bingcs.github.io/publications/) and [GrowSP++](https://bingcs.github.io/publications/) are
+    accepted by [TPAMI](https://www.computer.org/csdl/journal/tp)!
+
+- date: "2025-10-16"
+  text: >-
+    Our papers [MMOne](https://github.com/Neal2020GitHub/MMOne), [NormalCrafter](https://normalcrafter.github.io/),
+    [MambaML](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhu_MambaML_Exploring_State_Space_Models_for_Multi-Label_Image_Classification_ICCV_2025_paper.pdf)
+    are accepted by [ICCV 2025](https://iccv.thecvf.com/)!
+
+- date: "2025-08-31"
+  text: >-
+    Invited as a
+    [Technical Papers Committee Member (Area Chair)](https://asia.siggraph.org/2025/about-the-event/siggraph-asia-2025-committee/technical-papers-committee/),
+    and also serving as
+    [Session Chair @ 4D & Dynamic Scene Generation and Reconstruction](https://dl.acm.org/doi/proceedings/10.1145/3757377?tocHeading=heading19)
+    in December 2025 for [SIGGRAPH Asia 2025](https://asia.siggraph.org/2025/)!
+
+- date: "2025-08-06"
+  text: >-
+    We will organize a Thematic Session, [Spatial Intelligence in the Wild](https://www.isprs2026toronto.com/thematic-sessions) at the
+    International Society for Photogrammetry and Remote Sensing [ISPRS Congress 2026](https://www.isprs2026toronto.com/). See you in
+    Toronto!
+
+- date: "2025-06-10"
+  text: >-
+    Two papers, [CMFM](https://www.sciencedirect.com/science/article/abs/pii/S0924271625003272) and
+    [PF-USIE](https://www.sciencedirect.com/science/article/abs/pii/S1566253525004385), have been accepted to
+    [ISPRS J](https://www.sciencedirect.com/journal/isprs-journal-of-photogrammetry-and-remote-sensing) and
+    [Information Fusion](https://www.sciencedirect.com/journal/information-fusion), respectively!
